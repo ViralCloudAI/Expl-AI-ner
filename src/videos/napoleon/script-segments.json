@@ -2,7 +2,7 @@
  [
   {"text": "This farmer from Armenia said no to one million dollars...", "speed": 1.0, "gap": 0.2},
   {"text": "for this horse.", "speed": 0.95, "gap": 0.3},
-  {"text": "And the reason will shock you.", "speed": 1.0}
+  {"text": "And the reason will shock you.", "speed": 1.0, "slop_ok": ["will shock you"]}
  ],
  [
   {"text": "Meet Ah-rahm. He lives in a tiny village under Mount Ararat.", "speed": 1.08},

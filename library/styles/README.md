@@ -1,0 +1,17 @@
+# Visual styles
+
+Every style here is built in code (Remotion SVG + React, no GPU). Pick one not used in the last two reels, or build a new one and add it here. Copy the source folder as the starting point (`produce` step 0).
+
+| Style | Video | Layout | Palette / texture | Signature moves | Source |
+|---|---|---|---|---|---|
+| Level-up split screen | golf-bunker | Graphics top ~55 %, talking head bottom | Dark ground, red-orange tiers | Pyramid lights the next tier with a glow; presenter nods per tier | `src/videos/golf-bunker/` (`Pyramid.tsx`, `Presenter.tsx`, `parts.tsx`) |
+| Comic pop | breakup-boys | Full-frame panels, avatar sticker bottom-right (~25 %), caption box bottom-left | Per-step colour backdrops, halftone dots, rotating sunburst | Ink outlines with line boil on twos, hard shadows, rubber stamps, a meter that crashes to ERROR | `src/videos/breakup-boys/` (`Comic.tsx`) |
+| Sigma-edit noir | alpha-male | Full frame, cut-out at the bottom with red rim light | Black, bone white, blood red, film grain | Slam titles, impact frames, screen shakes, camera pushes into a face close-up, AURA counter HUD, word-by-word captions | `src/videos/alpha-male/` (`art.tsx`, `scenes.tsx`) |
+| Storybook pastel | wiener-horse | Full frame, no avatar, code-drawn character | Pastels, paper grain | Chapter cards, parametric character with walk/wobble/run cycles, camera pans along the gag | `src/videos/wiener-horse/` (`characters.tsx`) |
+| Paper collage | napoleon | Characters as photo stickers with white borders | Torn paper, paper grain | Ransom-note letters, tape labels, marker; animation on twos with jitter; photo puppets with stretchable layers | `src/videos/napoleon/` (`puppets.tsx`, `scenes.tsx`) |
+
+Shared pieces
+- `src/shared/TalkingHead.tsx`: jaw rig (loudness-driven jaw, blinks, sway) with per-face constants (`AZAT_RIG`, `ALPHA_RIG`, `FARMER_RIG`).
+- Kinetic captions from `timing.json` words (`align-words.py`).
+
+Not built yet (ideas for the next step up): claymation-look (SVG with soft shadows and squash), retro VHS infomercial, nature-documentary freeze-frame labels, newspaper / tabloid, blueprint / technical drawing, 8-bit game HUD, courtroom sketch.

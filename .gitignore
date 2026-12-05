@@ -5,3 +5,10 @@ out/
 .env
 .env.*
 .claude/settings.local.json
+node_modules/
+build/
+.remotion/
+*.log
+# generated media (character cutouts, voice, mixes): regenerate with the video's scripts
+public/videos/*/*.png
+public/videos/*/*.wav

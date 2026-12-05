@@ -1,0 +1,89 @@
+[
+  [
+    {
+      "text": "Most AI video is a slot machine.",
+      "gap": 0.3
+    }
+  ],
+  [
+    {
+      "text": "Type a prompt.",
+      "gap": 0.08
+    },
+    {
+      "text": "Pull the lever.",
+      "gap": 0.1
+    },
+    {
+      "text": "Pray the hands have five fingers.",
+      "gap": 0.25
+    },
+    {
+      "text": "Post it anyway.",
+      "gap": 0.6
+    }
+  ],
+  [
+    {
+      "text": "We run a hybrid.",
+      "gap": 0.15
+    },
+    {
+      "text": "AI makes the voice and the cut-out. Code controls everything else.",
+      "gap": 0.15
+    },
+    {
+      "text": "Every instruction is locked in before a single frame renders.",
+      "gap": 0.3
+    }
+  ],
+  [
+    {
+      "text": "First, the script runs through a slop filter.",
+      "gap": 0.1
+    },
+    {
+      "text": "Write game-changer, and the build fails.",
+      "gap": 0.6,
+      "slop_ok": [
+        "game-changer"
+      ]
+    }
+  ],
+  [
+    {
+      "text": "The voice is timed word by word, so captions land on the syllable.",
+      "gap": 0.35
+    }
+  ],
+  [
+    {
+      "text": "The avatar's jaw moves with the loudness of that voice. Every frame.",
+      "gap": 0.35
+    }
+  ],
+  [
+    {
+      "text": "The music is written in code, and it ducks under every word.",
+      "gap": 0.35
+    }
+  ],
+  [
+    {
+      "text": "A script scans every frame for glitches before a human sees it.",
+      "gap": 0.45
+    }
+  ],
+  [
+    {
+      "text": "Five reels. Five different looks. One pipeline.",
+      "gap": 0.4
+    }
+  ],
+  [
+    {
+      "text": "Follow Make Believe Media, and watch us build the next one.",
+      "gap": 0.3
+    }
+  ]
+]

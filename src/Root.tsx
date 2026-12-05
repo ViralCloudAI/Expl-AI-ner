@@ -4,6 +4,7 @@ import { Breakup, BREAKUP_DURATION } from "./videos/breakup-boys/Breakup";
 import { Alpha, ALPHA_DURATION } from "./videos/alpha-male/Alpha";
 import { WienerHorse, WIENER_DURATION } from "./videos/wiener-horse/WienerHorse";
 import { Napoleon, NAPOLEON_DURATION } from "./videos/napoleon/Napoleon";
+import { PromptAndPray, PROMPT_AND_PRAY_DURATION } from "./videos/prompt-and-pray/PromptAndPray";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -47,6 +48,15 @@ export const RemotionRoot: React.FC = () => (
       id="Napoleon"
       component={Napoleon}
       durationInFrames={NAPOLEON_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ handle: "@Make._Believe._Media" }}
+    />
+    <Composition
+      id="PromptAndPray"
+      component={PromptAndPray}
+      durationInFrames={PROMPT_AND_PRAY_DURATION}
       fps={30}
       width={1080}
       height={1920}

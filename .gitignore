@@ -15,3 +15,6 @@ public/videos/*/*.wav
 
 # reference videos for scout / remix (not ours to commit)
 inbox/
+public/videos/*/*.mp4
+public/videos/*/*.jpg
+public/videos/*/strip/

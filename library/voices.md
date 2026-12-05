@@ -12,6 +12,7 @@ All voices are Kokoro v1.0 (`kokoro-onnx`, Apache-2.0) style vectors, blended in
 | British nature-doc narrator | `0.7 bm_george + 0.3 bm_fable`, `lang="en-gb"` | `pitch=0.944:formant=preserved` | PACE 1.27 (George reads slowly) | wiener-horse |
 | True-story documentary narrator | `0.75 am_michael + 0.25 am_puck` | `pitch=0.97:formant=preserved` | PACE 1.10 | napoleon |
 | Deep, terse old farmer | `0.5 am_onyx + 0.5 am_fenrir` | `pitch=0.84:formant=preserved` (-3 st) | 0.8-0.9 | napoleon |
+| Clear, quick, dry explainer narrator | `0.7 am_michael + 0.3 am_puck` | `pitch=0.985:formant=preserved` | PACE 1.15 | prompt-and-pray |
 
 Tips
 - Spell names for the ear in `script-segments.json` ("Ah-rahm") and keep the real spelling in captions (`align-words.py` maps them back).

@@ -10,6 +10,7 @@
     "still": "remotion still",
     "typecheck": "tsc --noEmit",
     "render:golf-bunker": "remotion render GolfBunker out/golf-bunker/golf-bunker-raw.mp4 --muted",
+    "render:breakup-boys": "remotion render BreakupBoys out/breakup-boys/breakup-boys-raw.mp4 --muted",
     "finish": "bash scripts/finish.sh"
   },
   "dependencies": {

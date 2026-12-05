@@ -5,6 +5,8 @@ description: Index of the on-demand production skills library in skills-library/
 
 # Studio skills (on demand)
 
+This is the craft index for building. The writing pipeline (brief, ideas, hooks, script, comedy, un-slop, review) is run by the `studio` skill; see `docs/skills.md`.
+
 The full library lives in `skills-library/`. It is **not auto-loaded**, so it costs no context until you read a file from it. When a task matches a row below, **read that `SKILL.md` first** (and only the extra reference files it points to), then work.
 
 ## Which skill for which job
@@ -27,6 +29,9 @@ The full library lives in `skills-library/`. It is **not auto-loaded**, so it co
 | Three.js scenes, GLTF, camera | `skills-library/iart/threejs-animation/SKILL.md` |
 | Particles (confetti, sparks, smoke, snow) | `skills-library/iart/particle-system/SKILL.md` |
 | Word-accurate caption timing from audio (Whisper) | `skills-library/ours/whisper-align/SKILL.md` |
+| Hooks, scripts, ideas, captions/CTAs, Reels strategy (writing craft) | `skills-library/content/` (used by the `hooks`, `script`, `ideate`, `review` skills) |
+| AI-writing patterns to remove | `skills-library/writing/stop-slop`, `writing/humanizer` (used by `unslop`) |
+| Joke diagnosis, brainstorming | `skills-library/creative/joke-engineering`, `creative/brainstorming` (used by `comedy`, `ideate`) |
 
 ## Rules (always)
 

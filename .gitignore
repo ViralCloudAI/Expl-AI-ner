@@ -12,3 +12,6 @@ build/
 # generated media (character cutouts, voice, mixes): regenerate with the video's scripts
 public/videos/*/*.png
 public/videos/*/*.wav
+
+# reference videos for scout / remix (not ours to commit)
+inbox/

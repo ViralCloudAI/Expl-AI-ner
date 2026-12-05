@@ -12,6 +12,11 @@ export type Rig = {
   mouth: { x: number; y: number };
   jaw: { x0: number; x1: number; y0: number; y1: number };
   eyes: { x: number; y: number }[];
+  /** Optional sizes for a face at another scale (defaults fit AZAT_RIG). */
+  mouthW?: number; // closed mouth-interior width
+  mouthHalf?: number; // half-width of the lip line the jaw hangs from
+  mask?: { rx: number; ry: number; dy: number };
+  eye?: { w: number; top: number; cover: number; lidOff: number; lidH: number };
 };
 
 export const AZAT_RIG: Rig = {
@@ -45,30 +50,34 @@ export const blinkAmount = (f: number) => {
   return 0;
 };
 
-export const TalkingHead: React.FC<{ f: number; env: number[]; dir: string; rig?: Rig; jawPx?: number; filter?: string }> = ({
+export const TalkingHead: React.FC<{ f: number; env: number[]; dir: string; rig?: Rig; jawPx?: number; filter?: string; blink?: (f: number) => number }> = ({
   f,
   env,
   dir,
   rig = AZAT_RIG,
   jawPx = 12,
   filter,
+  blink = blinkAmount,
 }) => {
   const src = staticFile(`${dir}/${rig.src}`);
   const open = mouthOpen(env, f);
   const drop = open * jawPx;
-  const b = blinkAmount(f);
+  const b = blink(f);
   const { mouth: M, jaw: J } = rig;
   const layer: React.CSSProperties = { position: "absolute", left: 0, top: 0, width: rig.w, height: rig.h };
-  const LID_OFF = 8, LID_H = 11;
+  const MW = rig.mouthW ?? 68, MH = rig.mouthHalf ?? 50;
+  const MK = rig.mask ?? { rx: 92, ry: 140, dy: 40 };
+  const E = rig.eye ?? { w: 60, top: 13, cover: 26, lidOff: 8, lidH: 11 };
+  const LID_OFF = E.lidOff, LID_H = E.lidH;
   return (
     <div style={{ position: "relative", width: rig.w, height: rig.h, filter }}>
       <Img src={src} style={layer} />
       <div
         style={{
           position: "absolute",
-          left: M.x - (68 + 20 * open) / 2,
+          left: M.x - (MW + MW * 0.3 * open) / 2,
           top: M.y - 1,
-          width: 68 + 20 * open,
+          width: MW + MW * 0.3 * open,
           height: drop * 1.15,
           opacity: Math.min(1, drop / 2),
           borderRadius: "50%",
@@ -84,19 +93,19 @@ export const TalkingHead: React.FC<{ f: number; env: number[]; dir: string; rig?
         style={{
           ...layer,
           transform: `translateY(${drop}px)`,
-          clipPath: `polygon(${J.x0}px ${J.y0 + 6}px, ${M.x - 50}px ${J.y0}px, ${M.x}px ${J.y0 + 2}px, ${M.x + 50}px ${J.y0}px, ${J.x1}px ${J.y0 + 6}px, ${J.x1}px ${J.y1 + 40}px, ${J.x0}px ${J.y1 + 40}px)`,
-          WebkitMaskImage: `radial-gradient(ellipse 92px 140px at ${M.x}px ${J.y0 + 40}px, #000 45%, transparent 100%)`,
-          maskImage: `radial-gradient(ellipse 92px 140px at ${M.x}px ${J.y0 + 40}px, #000 45%, transparent 100%)`,
+          clipPath: `polygon(${J.x0}px ${J.y0 + 6}px, ${M.x - MH}px ${J.y0}px, ${M.x}px ${J.y0 + 2}px, ${M.x + MH}px ${J.y0}px, ${J.x1}px ${J.y0 + 6}px, ${J.x1}px ${J.y1 + 40}px, ${J.x0}px ${J.y1 + 40}px)`,
+          WebkitMaskImage: `radial-gradient(ellipse ${MK.rx}px ${MK.ry}px at ${M.x}px ${J.y0 + MK.dy}px, #000 45%, transparent 100%)`,
+          maskImage: `radial-gradient(ellipse ${MK.rx}px ${MK.ry}px at ${M.x}px ${J.y0 + MK.dy}px, #000 45%, transparent 100%)`,
         }}
       />
       {b > 0 &&
         rig.eyes.map((e, i) => {
-          const cover = 26 * b;
+          const cover = E.cover * b;
           const k = Math.max(1, cover / LID_H);
           return (
-            <div key={i} style={{ position: "absolute", left: e.x - 30, top: e.y - 13, width: 60, height: cover, overflow: "hidden", borderRadius: "0 0 50% 50%",
+            <div key={i} style={{ position: "absolute", left: e.x - E.w / 2, top: e.y - E.top, width: E.w, height: cover, overflow: "hidden", borderRadius: "0 0 50% 50%",
               WebkitMaskImage: "radial-gradient(ellipse 50% 90% at 50% 0%, #000 70%, transparent 100%)", maskImage: "radial-gradient(ellipse 50% 90% at 50% 0%, #000 70%, transparent 100%)" }}>
-              <Img src={src} style={{ position: "absolute", left: -(e.x - 30), top: -(e.y - 13 - LID_OFF), width: rig.w, height: rig.h, transformOrigin: `${e.x}px ${e.y - 13 - LID_OFF}px`, transform: `scaleY(${k})` }} />
+              <Img src={src} style={{ position: "absolute", left: -(e.x - E.w / 2), top: -(e.y - E.top - LID_OFF), width: rig.w, height: rig.h, transformOrigin: `${e.x}px ${e.y - E.top - LID_OFF}px`, transform: `scaleY(${k})` }} />
               <div style={{ position: "absolute", left: 4, right: 4, bottom: 0, height: 3, background: "#24170f", borderRadius: 3, filter: "blur(0.8px)" }} />
             </div>
           );

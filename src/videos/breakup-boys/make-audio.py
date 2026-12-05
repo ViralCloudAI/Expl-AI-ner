@@ -40,25 +40,36 @@ def tone(m, dur, kind="sine", d=0.25):
 def noise(dur, lo, hi, a=0.002, d=0.05):
     n = int(dur * SR); x = rng.standard_normal(n); return (lp(x, hi) - lp(x, lo)) * env(n, a, d)
 
-# ---------- music ----------
+# ---------- music: sneaky pizzicato + marimba, 116 BPM, swung ----------
 music = np.zeros(N)
-BPM = 128; bt = 60 / BPM; bar = 4 * bt
-prog = [(48, [60, 64, 67]), (53, [60, 65, 69]), (55, [59, 62, 67]), (48, [60, 64, 67])]
+BPM = 116; bt = 60 / BPM; bar = 4 * bt; swing = 0.18 * bt
 sad_from, sad_to = fr(beat_start(5)), fr(beat_start(6))
 fan_at = fr(beat_start(6)); scratch_at = fr(seg(6, 1)); back_at = fr(seg(6, 2))
-melody = [72, 74, 76, 79, 76, 74, 72, 67]
+def marimba(m, g=1.0):
+    n = int(0.5 * SR); t = np.arange(n) / SR; f = hz(m)
+    return (np.sin(2 * np.pi * f * t) * np.exp(-t / 0.18) + 0.35 * np.sin(2 * np.pi * 4 * f * t) * np.exp(-t / 0.02)) * np.minimum(1, t / 0.002) * g
+def pizz(m):
+    n = int(0.35 * SR); t = np.arange(n) / SR; f = hz(m)
+    tri = 2 * np.abs(2 * ((t * f) % 1) - 1) - 1
+    return lp(tri, 1400) * np.minimum(1, t / 0.003) * np.exp(-t / 0.09)
+def woodblock():
+    n = int(0.08 * SR); t = np.arange(n) / SR; return np.sin(2 * np.pi * 1250 * t) * np.exp(-t / 0.012)
+def tick():
+    n = int(0.03 * SR); x = rng.standard_normal(n); return (x - lp(x, 5000)) * np.exp(-np.arange(n) / SR / 0.006)
+# A minor "tiptoe": bass walks on the beat, marimba answers on the off-beats
+bass = [45, 48, 52, 48, 41, 45, 48, 45, 43, 47, 50, 47, 40, 44, 47, 44]
+mel = [76, None, 72, None, 74, 71, None, 69, 72, None, 69, None, 71, 68, None, 64]
 nb = int(N / SR / bar) + 1
 for b in range(nb):
-    t0 = b * bar; root, ch = prog[b % 4]
-    for k in range(4):
-        t = t0 + k * bt
+    for k in range(8):  # eighths
+        t = b * bar + k * bt / 2 + (swing if k % 2 else 0)
         if sad_from - 0.05 <= t < sad_to or fan_at - 0.05 <= t < back_at: continue
-        if k % 2 == 0: add(music, t, tone(root - 12 + (7 if k == 2 else 0), 0.3, "saw", 0.12) * 0.6, 0.5 if b else 0.25)  # oom
-        else:
-            for m in ch: add(music, t, tone(m, 0.18, "square", 0.05), 0.05 if b else 0.0)  # pah
-        add(music, t + bt / 2, noise(0.04, 3000, 9000, 0.001, 0.01), 0.12 if b > 1 else 0)  # shaker
-        if b >= 2 and b % 2 == 0:
-            add(music, t, tone(melody[(b * 4 + k) % 8], 0.22, "sine", 0.12), 0.12)  # whistle-ish line
+        step = (b % 4) * 4 + k // 2
+        if k % 2 == 0: add(music, t, pizz(bass[step]), 0.55 if b else 0.3)
+        if b >= 1 and k % 2 == 1 and mel[(b * 8 + k) % 16] is not None:
+            add(music, t, marimba(mel[(b * 8 + k) % 16]), 0.16)
+        if b >= 2: add(music, t, tick(), 0.05 if k % 2 else 0.03)
+        if b >= 2 and k in (2, 6): add(music, t, woodblock(), 0.1)
 # sad piano for step 5
 sad = [(57, [57, 60, 64]), (53, [57, 60, 65]), (48, [55, 60, 64]), (52, [56, 59, 64])]
 t = sad_from + 0.1; i = 0

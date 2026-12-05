@@ -1,0 +1,140 @@
+[
+ [
+  {
+   "text": "How to become an alpha male,",
+   "speed": 1.0
+  },
+  {
+   "text": "and mog everybody.",
+   "speed": 0.92,
+   "fx": "boom",
+   "gap": 0.5
+  },
+  {
+   "text": "Five steps. Zero feelings.",
+   "speed": 1.02
+  }
+ ],
+ [
+  {
+   "text": "Step one.",
+   "speed": 0.95
+  },
+  {
+   "text": "Two to three years in Dagestan.",
+   "speed": 1.0
+  },
+  {
+   "text": "Wake up at four. Run up a mountain.",
+   "speed": 1.12
+  },
+  {
+   "text": "Wrestle anyone who makes eye contact.",
+   "speed": 1.08,
+   "gap": 0.3
+  },
+  {
+   "text": "Including the mountain.",
+   "speed": 1.0
+  }
+ ],
+ [
+  {
+   "text": "Step two.",
+   "speed": 0.95
+  },
+  {
+   "text": "Wrestle a bear.",
+   "speed": 0.95
+  },
+  {
+   "text": "Not a big one. A medium bear.",
+   "speed": 1.08
+  },
+  {
+   "text": "Win on points.",
+   "speed": 1.0
+  }
+ ],
+ [
+  {
+   "text": "Step three.",
+   "speed": 0.95
+  },
+  {
+   "text": "Thirty raw eggs for breakfast.",
+   "speed": 1.05,
+   "gap": 0.3
+  },
+  {
+   "text": "Shells included.",
+   "speed": 1.0
+  },
+  {
+   "text": "Calcium is for alphas.",
+   "speed": 1.0
+  }
+ ],
+ [
+  {
+   "text": "Step four.",
+   "speed": 0.95
+  },
+  {
+   "text": "Myoo so hard your jawline needs a license.",
+   "speed": 1.08
+  },
+  {
+   "text": "Speak only in nods.",
+   "speed": 1.0,
+   "gap": 0.9
+  }
+ ],
+ [
+  {
+   "text": "Step five.",
+   "speed": 0.95
+  },
+  {
+   "text": "Walk into any room.",
+   "speed": 1.05
+  },
+  {
+   "text": "Everyone gets mogged.",
+   "speed": 1.0
+  },
+  {
+   "text": "The mirror gets mogged.",
+   "speed": 1.0
+  },
+  {
+   "text": "Congratulations. You are the alpha.",
+   "speed": 0.98,
+   "gap": 0.75
+  }
+ ],
+ [
+  {
+   "text": "Wrong.",
+   "speed": 0.8,
+   "voice": "bear",
+   "gap": 0.55
+  },
+  {
+   "text": "The bear is the alpha.",
+   "speed": 0.9,
+   "voice": "bear"
+  },
+  {
+   "text": "Follow Make Believe Media.",
+   "speed": 0.95,
+   "voice": "bear",
+   "gap": 0.5
+  },
+  {
+   "text": "Yes sir.",
+   "speed": 1.15,
+   "voice": "meek"
+  }
+ ]
+]

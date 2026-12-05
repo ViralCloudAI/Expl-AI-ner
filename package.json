@@ -1,0 +1,33 @@
+{
+  "name": "expl-ai-ner",
+  "version": "0.1.0",
+  "description": "Expl(AI)ner: product explainer videos rendered with Remotion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render",
+    "still": "remotion still",
+    "typecheck": "tsc --noEmit",
+    "render:golf-bunker": "remotion render GolfBunker out/golf-bunker/golf-bunker-raw.mp4 --muted",
+    "render:breakup-boys": "remotion render BreakupBoys out/breakup-boys/breakup-boys-raw.mp4 --muted --concurrency=1",
+    "render:alpha-male": "remotion render AlphaMale out/alpha-male/alpha-male-raw.mp4 --muted --concurrency=1",
+    "render:wiener-horse": "remotion render WienerHorse out/wiener-horse/wiener-horse-raw.mp4 --muted --concurrency=1",
+    "render:napoleon": "remotion render Napoleon out/napoleon/napoleon-raw.mp4 --muted --concurrency=1",
+    "finish": "bash scripts/finish.sh"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/media-utils": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

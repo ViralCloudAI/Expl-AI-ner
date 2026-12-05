@@ -1,0 +1,35 @@
+[
+ [
+  {"text": "This farmer from Armenia said no to one million dollars...", "speed": 1.0, "gap": 0.2},
+  {"text": "for this horse.", "speed": 0.95, "gap": 0.3},
+  {"text": "And the reason will shock you.", "speed": 1.0}
+ ],
+ [
+  {"text": "Meet Ah-rahm. He lives in a tiny village under Mount Ararat.", "speed": 1.08},
+  {"text": "And this is Napoleon.", "speed": 0.98, "gap": 0.5},
+  {"text": "The shortest horse in the world.", "speed": 1.0}
+ ],
+ [
+  {"text": "Tourists came from everywhere.", "speed": 1.05},
+  {"text": "Scientists measured his legs. Thirty centimeters.", "speed": 1.08}
+ ],
+ [
+  {"text": "Then came the offers.", "speed": 1.0},
+  {"text": "A prince offered a hundred thousand dollars.", "speed": 1.1, "gap": 0.15},
+  {"text": "No.", "voice": "farmer", "speed": 0.9, "gap": 0.3},
+  {"text": "Hollywood offered half a million.", "speed": 1.1, "gap": 0.15},
+  {"text": "No.", "voice": "farmer", "speed": 0.9, "gap": 0.3},
+  {"text": "A billionaire offered one million.", "speed": 1.05, "gap": 0.2},
+  {"text": "No.", "voice": "farmer", "speed": 0.8, "gap": 0.45}
+ ],
+ [
+  {"text": "Why would a poor farmer say no?", "speed": 1.0, "gap": 0.35},
+  {"text": "Then, one windy morning, a tourist got a little too close...", "speed": 1.08, "gap": 0.58}
+ ],
+ [
+  {"text": "and Napoleon stepped out of his ditch.", "speed": 1.0, "gap": 0.5},
+  {"text": "He is a completely normal horse.", "speed": 1.0},
+  {"text": "Ah-rahm has been digging ditches for seven years.", "speed": 1.05, "gap": 0.35},
+  {"text": "Follow Make Believe Media for more true stories.", "speed": 1.05}
+ ]
+]

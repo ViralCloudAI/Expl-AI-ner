@@ -1,0 +1,125 @@
+[
+ [
+  {
+   "text": "Scientists asked one simple question.",
+   "speed": 1.0
+  },
+  {
+   "text": "What if a horse...",
+   "speed": 0.95,
+   "gap": 0.35
+  },
+  {
+   "text": "but shorter?",
+   "speed": 0.9,
+   "gap": 0.45
+  },
+  {
+   "text": "Meet the dachs-horse.",
+   "speed": 0.95,
+   "gap": 0.75
+  }
+ ],
+ [
+  {
+   "text": "Step one. Take one horse.",
+   "speed": 1.0
+  },
+  {
+   "text": "Add one dachshund.",
+   "speed": 1.0
+  },
+  {
+   "text": "Don't ask how. Science doesn't know either.",
+   "speed": 1.08
+  }
+ ],
+ [
+  {
+   "text": "Eleven months later,",
+   "speed": 1.0
+  },
+  {
+   "text": "a tiny miracle.",
+   "speed": 0.9
+  },
+  {
+   "text": "The face of a horse.",
+   "speed": 1.0
+  },
+  {
+   "text": "The legs of a sausage.",
+   "speed": 1.0,
+   "gap": 0.3
+  },
+  {
+   "text": "His name is Frank.",
+   "speed": 0.95,
+   "gap": 0.7
+  }
+ ],
+ [
+  {
+   "text": "Day one. Frank tries to stand up.",
+   "speed": 1.05,
+   "gap": 0.4
+  },
+  {
+   "text": "He is already standing up.",
+   "speed": 1.0
+  },
+  {
+   "text": "Day two. Frank learns to walk.",
+   "speed": 1.05,
+   "gap": 0.6
+  },
+  {
+   "text": "Day three. Frank runs!",
+   "speed": 1.05
+  },
+  {
+   "text": "Top speed: two miles per hour.",
+   "speed": 1.05,
+   "gap": 0.55
+  }
+ ],
+ [
+  {
+   "text": "Every month, Frank grows...",
+   "speed": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "but only sideways.",
+   "speed": 0.95
+  },
+  {
+   "text": "At age one, he's twelve feet long,",
+   "speed": 1.05
+  },
+  {
+   "text": "and still knee high.",
+   "speed": 1.0
+  }
+ ],
+ [
+  {
+   "text": "Frank entered the Kentucky Derby.",
+   "speed": 1.0
+  },
+  {
+   "text": "That was in May.",
+   "speed": 0.95,
+   "gap": 0.5
+  },
+  {
+   "text": "He's still running.",
+   "speed": 0.95,
+   "gap": 0.5
+  },
+  {
+   "text": "Follow Make Believe Media for more questionable science.",
+   "speed": 1.05
+  }
+ ]
+]

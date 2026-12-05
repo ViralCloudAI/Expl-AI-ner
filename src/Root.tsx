@@ -2,6 +2,7 @@ import { Composition } from "remotion";
 import { GolfBunker, GOLF_BUNKER_DURATION } from "./videos/golf-bunker/GolfBunker";
 import { Breakup, BREAKUP_DURATION } from "./videos/breakup-boys/Breakup";
 import { Alpha, ALPHA_DURATION } from "./videos/alpha-male/Alpha";
+import { WienerHorse, WIENER_DURATION } from "./videos/wiener-horse/WienerHorse";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -27,6 +28,15 @@ export const RemotionRoot: React.FC = () => (
       id="AlphaMale"
       component={Alpha}
       durationInFrames={ALPHA_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ handle: "@Make._Believe._Media" }}
+    />
+    <Composition
+      id="WienerHorse"
+      component={WienerHorse}
+      durationInFrames={WIENER_DURATION}
       fps={30}
       width={1080}
       height={1920}

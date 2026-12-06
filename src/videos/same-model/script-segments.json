@@ -1,0 +1,154 @@
+[
+ [
+  {
+   "text": "Everyone gets the same AI model.",
+   "gap": 0.25
+  },
+  {
+   "text": "Same weights. Same button. Same prompt box.",
+   "gap": 0.35
+  },
+  {
+   "text": "So why do a few brands look like a brand, and the rest look like slop?",
+   "gap": 1.2
+  }
+ ],
+ [
+  {
+   "text": "Here's the one-click way.",
+   "gap": 0.3
+  },
+  {
+   "text": "Pick a preset. Hit generate.",
+   "gap": 1.6
+  },
+  {
+   "text": "Looks great. Now make episode two.",
+   "gap": 1.6
+  },
+  {
+   "text": "New face. New jaw. New shirt.",
+   "gap": 0.8
+  },
+  {
+   "text": "The template picks your look, and you rent it.",
+   "gap": 1.4
+  }
+ ],
+ [
+  {
+   "text": "Same model, in ComfyUI.",
+   "say": "Same model, in Comfy U.I.",
+   "gap": 0.5
+  },
+  {
+   "text": "Before the call, you add control.",
+   "gap": 0.8
+  },
+  {
+   "text": "A face reference holds the identity.",
+   "gap": 0.7
+  },
+  {
+   "text": "A style LoRA holds the look.",
+   "say": "A style Laura holds the look.",
+   "gap": 0.7
+  },
+  {
+   "text": "ControlNet holds the pose.",
+   "say": "Control net holds the pose.",
+   "gap": 0.7
+  },
+  {
+   "text": "A fixed seed makes it repeatable.",
+   "gap": 0.8
+  },
+  {
+   "text": "Every one of these is a node you can open, rewire and save.",
+   "gap": 1.6
+  }
+ ],
+ [
+  {
+   "text": "Now watch.",
+   "gap": 1.4
+  },
+  {
+   "text": "One character.",
+   "gap": 10.0
+  },
+  {
+   "text": "Ten styles.",
+   "gap": 9.0
+  },
+  {
+   "text": "Line up the eyes. Line up the jaw.",
+   "gap": 0.5
+  },
+  {
+   "text": "Zero drift.",
+   "gap": 2.2
+  }
+ ],
+ [
+  {
+   "text": "The style is a variable.",
+   "gap": 0.4
+  },
+  {
+   "text": "The identity is a constant.",
+   "gap": 0.6
+  },
+  {
+   "text": "That's what a brand needs from AI.",
+   "gap": 1.4
+  }
+ ],
+ [
+  {
+   "text": "Then go hybrid.",
+   "gap": 0.5
+  },
+  {
+   "text": "Real photos and footage for the world.",
+   "gap": 0.4
+  },
+  {
+   "text": "AI for the character.",
+   "gap": 0.4
+  },
+  {
+   "text": "Code for the type, the motion and the sound.",
+   "gap": 0.8
+  },
+  {
+   "text": "You get the speed, without the slop.",
+   "gap": 1.4
+  }
+ ],
+ [
+  {
+   "text": "Five reels. Five looks. One pipeline.",
+   "gap": 1.2
+  },
+  {
+   "text": "The model is the same for everyone.",
+   "gap": 0.5
+  },
+  {
+   "text": "The control you add before the call is the craft.",
+   "gap": 1.8
+  }
+ ],
+ [
+  {
+   "text": "Want the setup?",
+   "gap": 0.3
+  },
+  {
+   "text": "Comment MAKE BELIEVE, and we'll send you the free setup guide.",
+   "say": "Comment, Make Believe, and we'll send you the free setup guide.",
+   "gap": 0.3
+  }
+ ]
+]

@@ -5,6 +5,7 @@ import { Alpha, ALPHA_DURATION } from "./videos/alpha-male/Alpha";
 import { WienerHorse, WIENER_DURATION } from "./videos/wiener-horse/WienerHorse";
 import { Napoleon, NAPOLEON_DURATION } from "./videos/napoleon/Napoleon";
 import { PromptAndPray, PROMPT_AND_PRAY_DURATION } from "./videos/prompt-and-pray/PromptAndPray";
+import { SameModel, SAME_MODEL_DURATION } from "./videos/same-model/SameModel";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -57,6 +58,15 @@ export const RemotionRoot: React.FC = () => (
       id="PromptAndPray"
       component={PromptAndPray}
       durationInFrames={PROMPT_AND_PRAY_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ handle: "@Make._Believe._Media" }}
+    />
+    <Composition
+      id="SameModel"
+      component={SameModel}
+      durationInFrames={SAME_MODEL_DURATION}
       fps={30}
       width={1080}
       height={1920}

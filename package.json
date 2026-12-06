@@ -15,6 +15,7 @@
     "render:wiener-horse": "remotion render WienerHorse out/wiener-horse/wiener-horse-raw.mp4 --muted --concurrency=1",
     "render:napoleon": "remotion render Napoleon out/napoleon/napoleon-raw.mp4 --muted --concurrency=1",
     "render:prompt-and-pray": "remotion render PromptAndPray out/prompt-and-pray/prompt-and-pray-raw.mp4 --muted --concurrency=1",
+    "render:same-model": "remotion render SameModel out/same-model/same-model-raw.mp4 --muted",
     "finish": "bash scripts/finish.sh"
   },
   "dependencies": {
